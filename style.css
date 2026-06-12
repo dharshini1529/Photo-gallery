@@ -1,0 +1,52 @@
+header{
+    background-color: darkgreen;
+    color: white;
+    text-align:center;
+    padding: 5px;
+}
+
+.info{
+    background-color: darkgreen;
+    color: white;
+    text-align: center;
+    padding: 5px;
+}
+.hero{
+    font-size:large;
+}
+p{
+    font-size:medium;
+}
+.navmenu{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px;
+}
+.navmenu button{
+    background-color: darkgreen;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+
+}
+.navmenu button:hover{
+    background-color: yellowgreen;
+    color: black;
+}
+
+.gallary img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    
+}
+.gallary{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    padding: 20px;
+}
